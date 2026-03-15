@@ -71,7 +71,7 @@ export default function AboutPage() {
             className="order-1 md:order-2 relative h-[600px] flex items-center justify-center rounded-3xl overflow-hidden bg-gradient-to-br from-white/10 to-transparent border border-white/10"
           >
             <div className="absolute inset-0 bg-accent/10 blur-[80px]"></div>
-            <img src="/assets/sequence/42_AOV_Cryptomatte_00045.jpg" alt="Lightforce Technology" className="relative z-10 w-[120%] h-auto object-cover mix-blend-screen scale-150 -rotate-12 filter drop-shadow-[0_0_50px_rgba(230,0,0,0.3)]" />
+            <img src="/assets/sequence/42_AOV_Cryptomatte_00045.webp" alt="Lightforce Technology" className="relative z-10 w-[120%] h-auto object-cover mix-blend-screen scale-150 -rotate-12 filter drop-shadow-[0_0_50px_rgba(230,0,0,0.3)]" />
           </motion.div>
           
         </div>

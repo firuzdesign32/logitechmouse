@@ -9,7 +9,7 @@ const products = [
     name: "G502 X PLUS",
     category: "WIRELESS GAMING MOUSE",
     price: "$159.99",
-    image: "/assets/sequence/42_AOV_Cryptomatte_00000.jpg",
+    image: "/assets/sequence/42_AOV_Cryptomatte_00000.webp",
     features: "LIGHTFORCE SWITCHES • LIGHTSPEED • HERO 25K"
   },
   {
@@ -17,7 +17,7 @@ const products = [
     name: "PRO X SUPERLIGHT 2",
     category: "WIRELESS GAMING MOUSE",
     price: "$159.00",
-    image: "/assets/sequence/42_AOV_Cryptomatte_00060.jpg",
+    image: "/assets/sequence/42_AOV_Cryptomatte_00060.webp",
     features: "60G ULTRA LIGHTWEIGHT • HERO 2 SENSOR"
   },
   {
@@ -25,7 +25,7 @@ const products = [
     name: "G915 TKL",
     category: "WIRELESS GAMING KEYBOARD",
     price: "$229.99",
-    image: "/assets/sequence/42_AOV_Cryptomatte_00030.jpg",
+    image: "/assets/sequence/42_AOV_Cryptomatte_00030.webp",
     features: "TACTILE SWITCHES • LIGHTSYNC RGB"
   },
   {
@@ -33,7 +33,7 @@ const products = [
     name: "PRO X 2 LIGHTSPEED",
     category: "WIRELESS GAMING HEADSET",
     price: "$249.00",
-    image: "/assets/sequence/42_AOV_Cryptomatte_00085.jpg",
+    image: "/assets/sequence/42_AOV_Cryptomatte_00085.webp",
     features: "GRAPHENE DRIVERS • DTS HEADPHONE:X 2.0"
   }
 ];

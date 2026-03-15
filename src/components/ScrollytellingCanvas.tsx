@@ -30,8 +30,10 @@ export default function ScrollytellingCanvas({
 
     for (let i = 0; i < frameCount; i++) {
       const img = new Image();
-      const frameString = i.toString().padStart(5, '0');
-      img.src = `/assets/sequence/42_AOV_Cryptomatte_${frameString}.jpg`;
+      // Format: 42_AOV_Cryptomatte_00000.webp to 42_AOV_Cryptomatte_00090.webp
+      const paddedIndex = i.toString().padStart(5, '0');
+      const imagePath = `/assets/sequence/42_AOV_Cryptomatte_${paddedIndex}.webp`;
+      img.src = imagePath;
       
       img.onload = () => {
         loadedCount++;
